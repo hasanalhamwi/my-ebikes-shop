@@ -60,8 +60,8 @@
     "id": "devron",
     "name": "Devron",
     "tagline": "Sterke en lichte elektrische fiets, zeer netjes en met een vernieuwd elektrisch systeem.",
-    "price": "€435",
-    "oldPrice": "€485",
+    "price": "€465",
+    
     "status": "Beschikbaar",
     "cover": "images/devron/cover.jpg",
     "gallery": [
@@ -117,8 +117,8 @@
     "id": "amego-e-vibe-d2-herenfiets",
     "name": "Amego E-Vibe D2 Herenfiets",
     "tagline": "De fiets ziet er netjes en bijna als nieuw uit, met een vernieuwd elektrisch systeem.",
-    "price": "€400",
-    "oldPrice": "€445",
+    "price": "€445",
+    
     "status": "Binnenkort beschikbaar",
     "cover": "images/amego-e-vibe-d2-herenfiets/cover.jpg",
     "gallery": [
@@ -233,8 +233,8 @@
     "id": "altera",
     "name": "Altera",
     "tagline": "Robuuste stadsfiets met betrouwbare elektrische ondersteuning en een nieuwe accu.",
-    "price": "€400",
-    "oldPrice": "€445",
+    "price": "€450",
+   
     "status": "beschikbaar",
     "cover": "images/altera/cover.jpg",
     "gallery": [
@@ -289,8 +289,8 @@
     "id": "amslod-hamilton-sx",
     "name": "Amslod Hamilton SX",
     "tagline": "Klassieke Amslod e-bike met comfortabele zit, betrouwbare elektrische ondersteuning en een nieuwe accu.",
-    "price": "€400",
-    "oldPrice": "€445",
+    "price": "€425",
+    
     "status": "Beschikbaar",
     "cover": "images/amslod-hamilton-sx/cover.jpg",
     "gallery": [
@@ -345,8 +345,8 @@
     "id": "stella-modena-excellence",
     "name": "Stella Modena Excellence",
     "tagline": "Sterke elektrische fiets, zeer netjes en met een volledig vernieuwd elektrisch systeem.",
-    "price": "€585",
-    "oldPrice": "€630",
+    "price": "€625",
+   
     "status": "Beschikbaar",
     "cover": "images/stella-modena-excellence/cover.jpg",
     "gallery": [
@@ -404,8 +404,8 @@
     "id": "colorado-arrow",
     "name": "Colorado Arrow",
     "tagline": "Mooie stads-e-bike, bijna als nieuw met een volledig vernieuwd elektrisch systeem.",
-    "price": "€540",
-    "oldPrice": "€600",
+    "price": "€585",
+   
     "status": "Beschikbaar",
     "cover": "images/colorado-arrow/cover.jpg",
     "gallery": [
@@ -463,7 +463,7 @@
     "name": "Sparta F8e Limited Series",
     "tagline": "Zeer nette elektrische fiets met een volledig vernieuwd elektrisch systeem, ideaal voor dagelijks gebruik en langere ritten.",
     "price": "€585",
-    "oldPrice": "€650",
+    
     "status": "Beschikbaar",
     "cover": "images/sparta-f8-e-limited-series/cover.jpg",
     "gallery": [
@@ -627,37 +627,7 @@
     ],
     "whatsapp": "31648671806"
   },
-  {
-    "id": "qwic-n7.1",
-    "name": "QWIC N7.1",
-    "tagline": "Comfortabele stadsfiets met elektrische ondersteuning, ideaal voor korte en langere ritten.",
-    "price": "€335",
-    "oldPrice": "€375",
-    "status": "Beschikbaar",
-    "cover": "images/qwic-n7.1/cover.jpg",
-    "gallery": [
-      "images/qwic-n7.1/1.jpg",
-      "images/qwic-n7.1/2.jpg",
-      "images/qwic-n7.1/3.jpg",
-      "images/qwic-n7.1/4.jpg",
-      "images/qwic-n7.1/5.jpg",
-      "images/qwic-n7.1/6.jpg"
-    ],
-    "specsTitle": "Specificaties",
-    "specs": {
-      "Framemaat": "50 cm",
-      "Motor": "gebruikte QWIC N7.1",
-      "Accu": "gebruikte QWIC N7.1",
-      "Oplader": "gebruikte QWIC N7.1",
-      "Actieradius": "40-50 km",
-      "Versnellingen": "7-speed Shimano Nexus",
-      "Controller": "gebruikte QWIC N7.1",
-      "Kabels": "gebruikte QWIC N7.1",
-      "Sensoren": "gebruikte QWIC N7.1",
-      "Ondersteuningsstanden": "4 standen",
-      "Display": "gebruikte QWIC N7.1",
-      "Wielmaat": "28 inch"
-    },
+  
     "conditionTitle": "Elektrische onderdelen &amp; garantie",
     "condition": [
       {
@@ -687,8 +657,8 @@
     "id": "stella-vicenza-blue",
     "name": "Stella Vicenza",
     "tagline": "Degelijke en stijlvolle e-bike met een compleet nieuwe elektrische aandrijving voor comfortabel fietsen.",
-    "price": "€545",
-    "oldPrice": "€585",
+    "price": "€585",
+   
     "status": "Beschikbaar",
     "cover": "images/stella-vicenza-blue/cover.jpg",
     "gallery": [
