@@ -3,8 +3,8 @@
     "id": "gazelle-ultimate-t3i",
     "name": "Gazelle Ultimate T3i",
     "tagline": "Heel mooie, lichte en sterke elektrische fiets, zeer netjes en voorzien van een volledig vernieuwd elektrisch systeem.",
-    
-    "oldPrice": "€700",
+    "price": "€700",
+   
     "status": "Beschikbaar",
     "cover": "images/gazelle-ultimate-t3i/cover.jpg",
     "gallery": [
