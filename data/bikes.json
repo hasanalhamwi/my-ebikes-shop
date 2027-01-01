@@ -628,31 +628,6 @@
     "whatsapp": "31648671806"
   },
   
-    "conditionTitle": "Elektrische onderdelen &amp; garantie",
-    "condition": [
-      {
-        "item": "Motor",
-        "state": "een week"
-      },
-      {
-        "item": "Accu",
-        "state": "een week"
-      },
-      {
-        "item": "Controller",
-        "state": "een week"
-      },
-      {
-        "item": "Display",
-        "state": "een week"
-      },
-      {
-        "item": "Oplader",
-        "state": "een week"
-      }
-    ],
-    "whatsapp": "31648671806"
-  },
   {
     "id": "stella-vicenza-blue",
     "name": "Stella Vicenza",
