@@ -177,7 +177,7 @@
     "tagline": "Heel mooie, lichte en sterke elektrische fiets, zeer netjes en voorzien van een volledig vernieuwd elektrisch systeem.",
     "price": "€600",
     "oldPrice": "€650",
-    "status": "Beschikbaar",
+    "status": "Binnenkort Beschikbaar",
     "cover": "images/gazelle-orange-c7/cover.jpg",
     "gallery": [
       "images/gazelle-orange-c7/1.jpg",
@@ -341,65 +341,7 @@
     ],
     "whatsapp": "31648671806"
   },
-  {
-    "id": "stella-modena-excellence",
-    "name": "Stella Modena Excellence",
-    "tagline": "Sterke elektrische fiets, zeer netjes en met een volledig vernieuwd elektrisch systeem.",
-    "price": "€625",
-   
-    "status": "Beschikbaar",
-    "cover": "images/stella-modena-excellence/cover.jpg",
-    "gallery": [
-      "images/stella-modena-excellence/1.jpg",
-      "images/stella-modena-excellence/2.jpg",
-      "images/stella-modena-excellence/3.jpg",
-      "images/stella-modena-excellence/4.jpg",
-      "images/stella-modena-excellence/5.jpg",
-      "images/stella-modena-excellence/6.jpg",
-      "images/stella-modena-excellence/7.jpg",
-      "images/stella-modena-excellence/8.jpg",
-      "images/stella-modena-excellence/9.jpg"
-    ],
-    "specsTitle": "Specificaties",
-    "specs": {
-      "Framemaat": "52 cm",
-      "Motor": "Nieuw, 36V 250W",
-      "Accu": "Nieuw, 36V / 13Ah / 466Wh",
-      "Oplader": "Nieuw, output 42.0V / 2.0A",
-      "Actieradius": "80-100 km",
-      "Versnellingen": "7-speed Shimano Nexus",
-      "Controller": "Nieuw",
-      "Kabels": "Nieuw",
-      "Sensoren": "Nieuw",
-      "Ondersteuningsstanden": "5 standen",
-      "Display": "Modern, nieuw",
-      "Wielmaat": "28 inch"
-    },
-    "conditionTitle": "Elektrische onderdelen &amp; garantie",
-    "condition": [
-      {
-        "item": "Motor",
-        "state": "6 maanden"
-      },
-      {
-        "item": "Accu",
-        "state": "6 maanden"
-      },
-      {
-        "item": "Controller",
-        "state": "6 maanden"
-      },
-      {
-        "item": "Display",
-        "state": "6 maanden"
-      },
-      {
-        "item": "Oplader",
-        "state": "6 maanden"
-      }
-    ],
-    "whatsapp": "31648671806"
-  },
+  
   {
     "id": "colorado-arrow",
     "name": "Colorado Arrow",
@@ -458,63 +400,7 @@
     "whatsapp": "31648671806"
   },
   
-  {
-    "id": "sparta-f8-e-limited-series",
-    "name": "Sparta F8e Limited Series",
-    "tagline": "Zeer nette elektrische fiets met een volledig vernieuwd elektrisch systeem, ideaal voor dagelijks gebruik en langere ritten.",
-    "price": "€585",
-    
-    "status": "Beschikbaar",
-    "cover": "images/sparta-f8-e-limited-series/cover.jpg",
-    "gallery": [
-      "images/sparta-f8-e-limited-series/1.jpg",
-      "images/sparta-f8-e-limited-series/2.jpg",
-      "images/sparta-f8-e-limited-series/3.jpg",
-      "images/sparta-f8-e-limited-series/4.jpg",
-      "images/sparta-f8-e-limited-series/5.jpg",
-      "images/sparta-f8-e-limited-series/6.jpg",
-      "images/sparta-f8-e-limited-series/7.jpg"
-    ],
-    "specsTitle": "Specificaties",
-    "specs": {
-      "Framemaat": "52 cm",
-      "Motor": "Nieuw, 36V 250W",
-      "Accu": "Nieuw, 36V / 13Ah / 466Wh",
-      "Oplader": "Nieuw, output 42.0V / 2.0A",
-      "Actieradius": "80-100 km",
-      "Versnellingen": "7-speed Shimano Nexus",
-      "Controller": "Nieuw",
-      "Kabels": "Nieuw",
-      "Sensoren": "Nieuw",
-      "Ondersteuningsstanden": "5 standen",
-      "Display": "Modern, nieuw",
-      "Wielmaat": "28 inch"
-    },
-    "conditionTitle": "Elektrische onderdelen &amp; garantie",
-    "condition": [
-      {
-        "item": "Motor",
-        "state": "6 maanden"
-      },
-      {
-        "item": "Accu",
-        "state": "6 maanden"
-      },
-      {
-        "item": "Controller",
-        "state": "6 maanden"
-      },
-      {
-        "item": "Display",
-        "state": "6 maanden"
-      },
-      {
-        "item": "Oplader",
-        "state": "6 maanden"
-      }
-    ],
-    "whatsapp": "31648671806"
-  },
+  
   {
     "id": "stella-albatros",
     "name": "Stella Albatros",
