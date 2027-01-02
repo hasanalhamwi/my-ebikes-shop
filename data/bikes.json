@@ -632,8 +632,8 @@
     "id": "batavus-e90",
     "name": "Batavus e.90",
     "tagline": "Nette stadsfiets met elektrische ondersteuning en een nieuwe accu, geschikt voor verschillende dagelijkse ritten.",
-    "price": "€360",
-    "oldPrice": "€400",
+    "price": "€400",
+    "oldPrice": "€450",
     "status": "Beschikbaar",
     "cover": "images/batavus-e.90/cover.jpg",
     "gallery": [
